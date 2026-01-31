@@ -1,0 +1,9 @@
+name: corner-grading-api
+runtime: python3.10
+entrypoint: corner_grading_function:main
+
+packages:
+  - requirements.txt
+
+files:
+  - vit_corner_classifier.pt
