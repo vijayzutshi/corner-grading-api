@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+torch
+timm
+opencv-python-headless
+numpy
+requests
+pillow
+torchvision
